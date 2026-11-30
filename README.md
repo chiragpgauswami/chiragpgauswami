@@ -1,7 +1,7 @@
 [![MasterHead](https://raw.githubusercontent.com/chiragpgauswami/chiragpgauswami/main/cover.gif)](https://github.com/chiragpgauswami)
 
 <h1 align="center">Hi 👋, I'm Chirag P. Gauswami</h1>
-<h3 align="center">A passionate fullstck developer from India</h3>
+<h3 align="center">A passionate full-stack developer from India</h3>
 
 <img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/chiragpgauswami/chiragpgauswami/main/greeting.gif">
 
@@ -22,7 +22,7 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://x.com/chirag_v1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="chiragpgauswami" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/chiragpgauswami" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="chiragpgauswami" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/chiraggauswami/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="chiragpgauswami" height="30" width="40" /></a>
 <a href="https://stackoverflow.com/users/20185220" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="20185220" height="30" width="40" /></a>
 <a href="https://instagram.com/chiragpgauswami" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="chiragpgauswami" height="30" width="40" /></a>
 </p>
